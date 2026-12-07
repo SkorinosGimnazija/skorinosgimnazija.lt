@@ -12,7 +12,7 @@ import type { AppointmentDate, AppointmentHost, AppointmentRequest, AppointmentT
 import { useTranslations } from 'next-intl'
 import { type ChangeEvent, type SubmitEvent, useState } from 'react'
 import { toast } from 'sonner'
-import { clsx } from "cn";
+import { clsx } from 'cn'
 
 interface Props {
   types: AppointmentType[]
@@ -171,17 +171,6 @@ export function PostParentsRegistrationForm({ types }: Props) {
           </Field>
 
           <Field>
-            <FieldLabel htmlFor="reg-name">Jūsų vardas *</FieldLabel>
-            <Input
-              id="reg-name"
-              name={'name' satisfies keyof FormDataEntries}
-              autoComplete="name"
-              maxLength={256}
-              required
-            />
-          </Field>
-
-          <Field>
             <FieldLabel htmlFor="reg-note">Vaiko vardas, pavardė ir klasė *</FieldLabel>
             <Input
               id="reg-note"
@@ -193,7 +182,18 @@ export function PostParentsRegistrationForm({ types }: Props) {
           </Field>
 
           <Field>
-            <FieldLabel htmlFor="reg-email">El. paštas (@gmail.com) *</FieldLabel>
+            <FieldLabel htmlFor="reg-name">Jūsų vardas *</FieldLabel>
+            <Input
+              id="reg-name"
+              name={'name' satisfies keyof FormDataEntries}
+              autoComplete="name"
+              maxLength={256}
+              required
+            />
+          </Field>
+
+          <Field>
+            <FieldLabel htmlFor="reg-email">Jūsų el. paštas (@gmail.com) *</FieldLabel>
             <Input
               id="reg-email"
               type="email"
