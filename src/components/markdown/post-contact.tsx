@@ -41,7 +41,7 @@ function ContactLine({ icon: Icon, name, value }: ContactLineProps) {
   return (
     <p>
       <Icon className="inline size-5 mr-1" />
-      <span className="select-none">{name}: </span><span className="break-all">{value}</span>
+      <span className="select-none">{name} </span><span className="break-all">{value}</span>
     </p>
   )
 }
