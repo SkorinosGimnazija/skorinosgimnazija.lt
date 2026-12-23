@@ -1,3 +1,4 @@
+import { Background } from '@/components/background/background'
 import { Banners } from '@/components/banners/banners'
 import { Events } from '@/components/events/events'
 import { Footer } from '@/components/footer/footer'
@@ -57,6 +58,8 @@ export default async function LocaleRootLayout({ children }: LayoutProps<'/[loca
       className={clsx('antialiased', sans.variable, 'font-sans', serif.variable)}
     >
     <body className="relative bg-background text-foreground">
+
+    <Background />
 
     <NextIntlClientProvider>
 
