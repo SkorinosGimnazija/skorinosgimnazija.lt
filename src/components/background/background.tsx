@@ -16,12 +16,17 @@ const blobs = [
   { path: 3, left: '40%', top: '94%', size: 192, dx: '15vw', dy: '-18vh', duration: 42, delay: -25 },
   { path: 0, left: '6%', top: '10%', size: 192, dx: '18vw', dy: '20vh', duration: 57, delay: -16 },
   { path: 1, left: '50%', top: '14%', size: 176, dx: '-20vw', dy: '14vh', duration: 44, delay: -35 },
+  { path: 3, left: '17%', top: '47%', size: 168, dx: '13vw', dy: '-21vh', duration: 63, delay: -28 },
+  { path: 0, left: '58%', top: '71%', size: 212, dx: '-19vw', dy: '-13vh', duration: 41, delay: -9 },
+  { path: 2, left: '89%', top: '27%', size: 184, dx: '-21vw', dy: '17vh', duration: 56, delay: -44 },
+  { path: 1, left: '33%', top: '59%', size: 160, dx: '22vw', dy: '15vh', duration: 49, delay: -18 },
+  { path: 3, left: '73%', top: '86%', size: 204, dx: '-15vw', dy: '-19vh', duration: 67, delay: -37 },
 ]
 
 export function Background() {
   return (
     <div
-      className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+      className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
       aria-hidden="true"
     >
       {blobs.map((blob, i) => (
